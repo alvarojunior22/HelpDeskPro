@@ -22,10 +22,18 @@ export default function ClientDashboard() {
 
   // Protección de rol
   useEffect(() => {
-    if (!loading && (!user || user.role !== "client")) {
+    if (loading) return; // ⬅ NO hacer nada hasta que termine de cargar
+
+    if (!user) {
+      router.push("/login");
+      return;
+    }
+
+    if (user.role !== "client") {
       router.push("/login");
     }
   }, [user, loading, router]);
+
 
   // Cargar tickets
   const loadTickets = async () => {

@@ -39,6 +39,7 @@ export default function LoginPage() {
         } finally {
             setLoading(false);
         }
+        
     };
 
     return (
@@ -70,7 +71,7 @@ export default function LoginPage() {
 
                     <label className="text-sm text-slate-600">Correo electrónico</label>
                     <input
-                        className="w-full border border-slate-300 rounded px-4 py-3 mb-4 text-base focus:border-blue-500 focus:ring-1 focus:ring-blue-400"
+                        className="w-full border border-slate-300 rounded px-4 py-3 mb-4 text-base text-black focus:border-blue-500 focus:ring-1 focus:ring-blue-400"
                         type="email"
                         value={email}
                         onChange={e => setEmail(e.target.value)}
@@ -78,7 +79,7 @@ export default function LoginPage() {
 
                     <label className="text-sm text-slate-600">Contraseña</label>
                     <input
-                        className="w-full border border-slate-300 rounded px-4 py-3 mb-6 text-base focus:border-blue-500 focus:ring-1 focus:ring-blue-400"
+                        className="w-full border border-slate-300 rounded px-4 py-3 mb-6 text-base text-black focus:border-blue-500 focus:ring-1 focus:ring-blue-400"
                         type="password"
                         value={password}
                         onChange={e => setPassword(e.target.value)}

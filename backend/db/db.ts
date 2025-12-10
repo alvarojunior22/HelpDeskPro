@@ -1,4 +1,8 @@
 import mongoose from "mongoose";
+import dotenv from "dotenv";
+
+// Cargar variables desde backend/.env.local
+dotenv.config({ path: "./backend/.env.local" });
 
 const MONGODB_URI = process.env.MONGODB_URI;
 
